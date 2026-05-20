@@ -1,0 +1,19 @@
+{
+  "name": "ruleguard0915",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "license": "BSD-3-Clause",
+  "scripts": {
+    "dev": "devvit playtest",
+    "upload": "devvit upload",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@devvit/public-api": "0.12.24"
+  },
+  "devDependencies": {
+    "devvit": "0.12.24",
+    "typescript": "5.8.3"
+  }
+}
